@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="seat_id_tag" type="id"/>
+    <item name="seat_state_tag" type="id"/>
+    <item name="seat_row_tag" type="id"/>
+    <item name="seat_col_tag" type="id"/>
+</resources>

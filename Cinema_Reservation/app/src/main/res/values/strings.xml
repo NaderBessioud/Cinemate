@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Cinemate</string>
+
+    <string name="map_key" translatable="false">AIzaSyCTXbMrrDKggjc87rtW3MZAJDY82hFcI-g</string>
+    <string name="Welcome">Welcome to Cinemate</string>
+    <string name="signin">Sign in</string>
+    <string name="Reserver">Faire une \nréservation</string>
+    <string name="Lister">Voir la liste \ndes films</string>
+    <string name="RparTel">Réserver par \ntéléphone</string>
+    <string name="Contact">Contactez-nous</string>
+    <string name="CIN"> CIN</string>
+    <string name="Pass"> Password</string>
+    <string name="Nom">Entrer votre \nNom</string>
+    <string name="Prenom">Entrer votre \nPrenom</string>
+    <string name="Rue">Rue</string>
+    <string name="Ville">Ville</string>
+    <string name="Gouvernat">Gouvernat</string>
+    <string name="Age">Votre age</string>
+    <string name="nbPlace">Nombre de place </string>
+    <string name="Titre">Titre du Film</string>
+    <string name="Auteur">Auteur du Film</string>
+    <string name="Salle">Salle d\'exposition</string>
+    <string name="nbPlaceDispo">Nombre de place disponible </string>
+    <string name="best">Liste des film </string>
+    <string name="bests">meilleur serie populaire </string>
+
+    <string name="title_activity_local_salle">Map</string>
+    <string name="facebook_app_id">761782832987449</string>
+    <string name="fb_login_protocol_scheme">fb761782832987449</string>
+    <string name="facebook_client_token">028a9ca068906c34aa63b236c2da242d</string>
+
+
+
+    <string-array name="salle_array">
+        <item>Veuillez choisir une salle</item>
+        <item>Cinevog</item>
+        <item> L’Agora</item>
+        <item>Le Colisée</item>
+
+        <item>ABC</item>
+        <item>Le Palace</item>
+        <item>Cine jamil</item>
+
+
+    </string-array>
+
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/EID"
+        android:hint="Id du film"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ET1"
+        android:hint="@string/Titre"
+        android:layout_below="@id/EID"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ES1"
+        android:layout_below="@id/ET1"
+        android:layout_marginTop="10dp"
+        android:hint="@string/Salle"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/EP1"
+        android:layout_marginTop="10dp"
+        android:hint="@string/nbPlaceDispo"
+        android:layout_below="@id/ES1"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/EA1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/EP1"
+        android:hint="Affiche du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ED1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/EA1"
+        android:hint="description du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Ecover1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/ED1"
+        android:hint="cover du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Etrailer1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Ecover1"
+        android:hint="link du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Edate1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Etrailer1"
+        android:hint="date du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Eheure1"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Edate1"
+        android:hint="heure du film"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Eheure1"
+        android:id="@+id/BtModiffierF"
+        android:text="Modiffier"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:background="@color/colorAccent"
+        android:textColor="@android:color/white"
+
+        />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

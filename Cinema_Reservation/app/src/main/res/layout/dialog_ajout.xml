@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ET"
+        android:hint="@string/Titre"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ES"
+        android:layout_below="@id/ET"
+        android:layout_marginTop="10dp"
+        android:hint="@string/Salle"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/EP"
+        android:layout_marginTop="10dp"
+        android:hint="@string/nbPlaceDispo"
+        android:layout_below="@id/ES"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/EA"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/EP"
+        android:hint="Affiche du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ED"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/EA"
+        android:hint="description du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Ecover"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/ED"
+        android:hint="cover du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Etrailer"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Ecover"
+        android:hint="link du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Edate"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Etrailer"
+        android:hint="date du film"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Eheure"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/Edate"
+        android:hint="heure du film"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Eheure"
+        android:id="@+id/BtAjoutF"
+        android:text="Ajouter"
+        android:layout_centerHorizontal="true"
+
+        android:background="@color/colorAccent"
+        android:textColor="@android:color/white"
+
+        />
+
+</RelativeLayout>

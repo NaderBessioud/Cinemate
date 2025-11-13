@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UI.Film_detail"
+    android:padding="0dp"
+    android:clipToPadding="false"
+    android:background="@color/colorPrimary1">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/cover_img"
+            android:layout_width="0dp"
+            android:layout_height="245dp"
+            android:layout_marginTop="4dp"
+            android:scaleType="fitXY"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintTop_toTopOf="@+id/cover_img"
+            app:layout_constraintBottom_toBottomOf="@+id/cover_img"
+            app:layout_constraintStart_toStartOf="@+id/cover_img"
+            app:layout_constraintEnd_toEndOf="@+id/cover_img"
+            app:srcCompat="@drawable/gradient_bg" />
+
+
+        <ImageView
+            android:id="@+id/film_datail_img"
+            android:layout_width="125dp"
+            android:layout_height="175dp"
+
+            android:layout_marginStart="16dp"
+            android:scaleType="centerCrop"
+            android:transitionName="sharedName"
+            app:layout_constraintBottom_toBottomOf="@+id/cover_img"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/cover_img"
+            app:srcCompat="@drawable/ic_launcher_background" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/FB1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            app:backgroundTint="#3F51B5"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView5"
+            app:layout_constraintEnd_toEndOf="@+id/imageView5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/imageView5"
+            app:srcCompat="@drawable/ic_play_arrow" />
+
+        <TextView
+            android:textColor="@android:color/white"
+            android:id="@+id/film_detail_titre"
+            android:maxLines="3"
+            android:ellipsize="end"
+            android:layout_width="0dp"
+
+            android:inputType="textMultiLine"
+            android:singleLine="false"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginRight="16dp"
+            android:text="TextView"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/film_datail_img"
+            app:layout_constraintTop_toBottomOf="@+id/cover_img" />
+
+        <TextView
+            android:id="@+id/textcat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="16dp"
+            android:text="TextView"
+            android:textColor="#AAAAAA"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/film_datail_img"
+            app:layout_constraintTop_toBottomOf="@+id/film_detail_titre" />
+
+        <TextView
+            android:id="@+id/TxtSalle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="46dp"
+            android:text="TextView"
+            android:textSize="16sp"
+            android:fontFamily="@font/lobster"
+            android:textColor="@android:color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ratingBar" />
+
+        <TextView
+            android:id="@+id/TxtNB"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:textSize="16sp"
+            android:text="TextView"
+            android:fontFamily="@font/lobster"
+            android:textColor="@android:color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/TxtSalle" />
+
+        <TextView
+            android:id="@+id/TxtDispo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Dispononible"
+            android:textColor="@android:color/holo_green_dark"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/TxtNB" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/BtnRes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Book Seats"
+            app:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_gradient"
+            app:icon="@drawable/ic_seat"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:cornerRadius="24dp"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/TxtDispo" />
+
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="60dp"
+            android:numStars="5"
+            android:saveEnabled="true"
+            android:stepSize="0.1"
+            android:isIndicator="true"
+            android:theme="@style/CustomRatingBar"
+
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/film_datail_img" />
+
+        <com.google.android.material.button.MaterialButton
+
+            android:id="@+id/BtnRate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/button_gradient"
+            android:backgroundTint="@null"
+            app:cornerRadius="24dp"
+            android:text="Rate movie"
+
+            app:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+
+            app:icon="@drawable/ic_rate"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+
+
+        app:layout_constraintStart_toEndOf="@+id/BtnRes"
+            app:layout_constraintTop_toBottomOf="@+id/TxtDispo" />
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

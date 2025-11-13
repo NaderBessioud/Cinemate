@@ -1,0 +1,253 @@
+<div class="body">
+  <div class="container">
+    <header class="">
+      <div class="navbar1">
+        <button class="navbar1-menu-btn">
+          <span class="one"></span>
+          <span class="two"></span>
+          <span class="three"></span>
+        </button>
+
+        <a href="#" class="navbar1-brand">
+          <img src="assets/logo.png" alt="logo">
+        </a>
+
+        <nav class="">
+          <ul class="navbar1-nav">
+            <li><a href="cinemate/home" class="navbar1-link">Home</a></li>
+
+          </ul>
+        </nav>
+
+        <div class="navbar1-actions">
+          <form action="#" class="navbar1-form">
+            <input type="text" name="search" placeholder="I'm looking for..." class="navbar1-form-search">
+
+            <button class="navbar1-form-btn">
+              <ion-icon name="search"></ion-icon>
+            </button>
+
+            <button class="navbar1-form-close">
+              <ion-icon name="close-circle-outline"></ion-icon>
+            </button>
+          </form>
+
+          <button class="navbar1-search-btn">
+            <ion-icon name="search"></ion-icon>
+          </button>
+
+          <a href="#" class="navbar1-signin">
+            <span>Sign out</span>
+            <ion-icon name="log-in"></ion-icon>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-content">
+      <div class="container-fluid">
+        <div class="row" style="justify-content: space-between; padding: 0 100px">
+
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="card card-stats">
+              <div class="card-header card-header-success card-header-icon">
+
+                <p class="card-category">Revenue</p>
+                <h3 class="card-title">${{ revenue }}</h3>
+              </div>
+              <div class="card-footer">
+                <div class="stats">
+                  <i class="material-icons">date_range</i> Last month
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="card card-stats">
+              <div class="card-header card-header-danger card-header-icon">
+
+                <p class="card-category">Shows</p>
+                <h3 class="card-title">{{nbshows}}</h3>
+              </div>
+              <div class="card-footer">
+                <div class="stats">
+                  <i class="material-icons">date_range</i> Last month
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <div class="card card-stats">
+              <div class="card-header card-header-info card-header-icon">
+
+                <p class="card-category">Users</p>
+                <h3 class="card-title">+ {{nbuser}}</h3>
+              </div>
+              <div class="card-footer">
+                <div class="stats">
+                  <i class="material-icons">date_range</i> Last month
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="row">
+          <div class="col-12">
+            <div class="card card-chart">
+              <div class="card-header card-header-success">
+                <h4 class="card-title">Revenue by month</h4>
+                <div class="ct-chart" id="dailySalesChart"></div>
+              </div>
+              <div class="card-body">
+
+
+                  <apx-chart
+                    [series]="lineChartSeries"
+                    [chart]="lineChartDetails"
+                    [xaxis]="lineChartXAxis"
+                    [stroke]="lineChartStroke"
+                    >
+                  </apx-chart>
+
+              </div>
+
+            </div>
+          </div>
+
+
+
+
+        </div>
+        <div class="row">
+          <div class="col-lg-6 col-md-12">
+            <div class="card">
+              <div class="card-header card-header-tabs card-header-primary">
+                <div class="nav-tabs-navigation">
+                  <div class="nav-tabs-wrapper">
+                    <ul class="nav nav-tabs" data-tabs="tabs">
+                      <li class="nav-item">
+                        <a mat-button class="nav-link" href="#profile" data-toggle="tab" (click)="$event.preventDefault(); selectedTab = 0" [class.active]="selectedTab === 0">
+                          <i class="material-icons">movie</i>Revenue by Movie
+                          <div class="ripple-container"></div>
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a mat-button class="nav-link" href="" data-toggle="tab" (click)="$event.preventDefault(); selectedTab = 1" [class.active]="selectedTab === 1">
+                          <i class="material-icons">theaters</i> Revenue by Cinema
+                          <div class="ripple-container"></div>
+                        </a>
+                      </li>
+
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="tab-content">
+                  <div class="tab-pane"  [class.active]="selectedTab === 0">
+                    <apx-chart
+                      *ngIf="selectedTab === 0"
+                      [series]="barChartSeries"
+                      [chart]="barChartDetails"
+                      [xaxis]="barChartXAxis"
+                      [plotOptions]="barChartPlotOptions"
+                      >
+                    </apx-chart>
+                  </div>
+                  <div class="tab-pane" [class.active]="selectedTab === 1">
+                    <apx-chart
+                      *ngIf="selectedTab === 1"
+                      [series]="CinemaBarChartSeries"
+                      [chart]="barChartDetails"
+                      [xaxis]="CinemaBarChartXAxis"
+                      [plotOptions]="barChartPlotOptions"
+                    >
+                    </apx-chart>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="col-lg-6 col-md-12">
+            <div class="card">
+              <div class="card-header card-header-warning" style="background: linear-gradient(60deg, #42a5f5, #1e88e5);">
+                <h4 class="card-title">Revenue By Movie type</h4>
+
+              </div>
+              <div class="card-body table-responsive">
+                <apx-chart
+                  [series]="donutSeries"
+                  [chart]="donutChartDetails"
+                  [labels]="donutLabels"
+                  [responsive]="donutResponsive"
+                  >
+                </apx-chart>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-12">
+            <div class="card">
+              <div class="card-header card-header-warning">
+                <h4 class="card-title">Shows</h4>
+                <p class="card-category">Those are the shows of today: {{today| date:'d MMMM y'}}</p>
+              </div>
+              <div class="card-body table-responsive">
+                <table class="table">
+                  <thead class="text-warning">
+                  <th>Movie</th>
+                  <th>Cinema</th>
+                  <th>Salle</th>
+                  <th>Time</th>
+                  </thead>
+                  <tbody>
+                  <tr *ngFor="let p of presentations">
+                    <td>{{p.filmpres.titre}}</td>
+                    <td>{{p.sallepres.cinemas.libelle}}</td>
+                    <td>{{p.sallepres.libelle}}</td>
+                    <td>{{ p.heure }}</td>
+                  </tr>
+
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-12">
+            <div class="card">
+              <div class="card-header card-header-warning" style=" background: linear-gradient(135deg, #1a2733, #1e3a47, #164a56);">
+                <h4 class="card-title">Reservations Heatmap</h4>
+                <p class="card-category">Reservation by day and time range</p>
+              </div>
+              <div class="card-body table-responsive">
+                <apx-chart
+                  [series]="heatmapSeries"
+                  [chart]="heatmapChart"
+
+                  [xaxis]="heatmapXAxis"
+                  [yaxis]="heatmapYAxis"
+                  [legend]="heatmapLegend"
+                  [plotOptions]="heatmapPlotOptions">
+                </apx-chart>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+</div>

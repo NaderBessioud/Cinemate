@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/reservation"
+        android:icon="@drawable/icplay"
+        android:title="Reservation" />
+
+    <item
+        android:id="@+id/details"
+        android:icon="@drawable/ic_location"
+        android:title="Details" />
+
+    <item
+        android:id="@+id/myreservation"
+        android:icon="@drawable/ic_menu"
+        android:title="My Reservations" />
+
+    <item
+        android:id="@+id/myprofile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile" />
+</menu>
+
